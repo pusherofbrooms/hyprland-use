@@ -7,11 +7,10 @@ and click, and `wtype` or `xdotool` to type on Wayland or XWayland respectively.
 ## Install
 
 From a checkout, run `pi install "$PWD"` and keep the checkout in place.
-Or install directly from Git, replacing `OWNER` and `COMMIT` with the repository
-owner and a revision you trust:
+Or install directly from Git, replacing `COMMIT` with a revision you trust:
 
 ```sh
-pi install git:github.com/OWNER/hyprland-use@COMMIT
+pi install git:github.com/pusherofbrooms/hyprland-use@COMMIT
 ```
 
 Start Pi inside Hyprland, or run `/reload` in an existing session. Try:
