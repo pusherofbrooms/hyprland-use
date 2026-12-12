@@ -1,0 +1,12 @@
+{
+  "name": "hyprland-use",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "John Jorgensen",
+  "description": "Operate a Hyprland desktop on NixOS with native Wayland and XWayland CLI tools",
+  "keywords": ["pi-package", "hyprland", "nixos"],
+  "files": ["skills", "tests", "flake.nix", "flake.lock"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
